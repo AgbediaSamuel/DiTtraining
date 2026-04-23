@@ -1,0 +1,64 @@
+=== Stroke DiT v2 Right-Sized Sweep ===
+Wed Apr 15 05:09:29 UTC 2026
+
+Config: tiny
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE v2
+Pre-encoding samples through InkVAE v2...
+  Encoded 12195 samples, d_z=256, max_tokens=500
+Stroke DiT v2: 525,824 params
+  Epoch   1 | loss 159.219213 | best 159.219213 | 25s
+  Epoch  10 | loss 99.753651 | best 99.753651 | 247s
+  Epoch  20 | loss 98.884405 | best 98.351250 | 494s
+  Epoch  30 | loss 98.717609 | best 96.949891 | 744s
+
+Generating samples...
+Saved stroke_dit_v2_samples.png
+Total time: 747s
+
+Config: small
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE v2
+Pre-encoding samples through InkVAE v2...
+  Encoded 12195 samples, d_z=256, max_tokens=500
+Stroke DiT v2: 1,095,808 params
+  Epoch   1 | loss 149.411732 | best 149.411732 | 32s
+  Epoch  10 | loss 97.640370 | best 97.640370 | 305s
+  Epoch  20 | loss 97.018560 | best 97.018560 | 606s
+  Epoch  30 | loss 96.864503 | best 95.477224 | 908s
+
+Generating samples...
+Saved stroke_dit_v2_samples.png
+Total time: 911s
+
+Config: med
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE v2
+Pre-encoding samples through InkVAE v2...
+  Encoded 12195 samples, d_z=256, max_tokens=500
+Stroke DiT v2: 1,870,592 params
+  Epoch   1 | loss 142.528957 | best 142.528957 | 30s

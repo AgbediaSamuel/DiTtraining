@@ -1,0 +1,29 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+  Computing latent normalization stats...
+  Latent stats computed: d_z=256, max_tokens=500
+Tiny model: 525,824 params
+  Epoch  1 | loss 254.0061 | best 254.0061 | 91s
+  Epoch  5 | loss 201.3262 | best 201.3262 | 457s
+  Epoch 10 | loss 197.5363 | best 196.8573 | 910s
+  Epoch 15 | loss 195.7691 | best 195.7691 | 1372s
+  Epoch 20 | loss 195.6660 | best 195.1439 | 1829s
+  Epoch 25 | loss 194.7052 | best 194.7052 | 2279s
+  Epoch 30 | loss 195.5657 | best 194.2799 | 2738s
+  Epoch 35 | loss 195.5547 | best 194.2799 | 3190s
+  Epoch 40 | loss 195.1178 | best 194.2799 | 3644s
+  Epoch 45 | loss 195.0964 | best 194.2799 | 4104s
+  Epoch 50 | loss 195.7278 | best 194.2799 | 4558s
+
+Epsilon pred stats: mean=-0.0012 std=0.4836
+Expected for good eps pred: mean~0, std~1
+Generating sample...
+Saved stroke_cpu_epsilon_test.png

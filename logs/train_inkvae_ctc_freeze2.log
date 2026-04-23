@@ -1,0 +1,104 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Device: cuda
+GPU: NVIDIA GH200 480GB
+VRAM: 101.5 GB
+
+Loading IAM-OnDB...
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 13201 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Samples with text: 12187/12195
+Split: 9677 train, 2518 val
+Loaded pretrained InkVAE from /lambda/nfs/CS156-Final/experiments/ink_vae_76pct_weights.pt (30/30 params)
+InkVAE: 1,027,668 params | CTC head: 713,169 params | Total: 1,740,837
+
+--- PHASE 1: CTC head warmup (50 epochs, VAE frozen) ---
+LR: CTC=0.001
+P1   1/50 | ctc_loss=8.766 train_acc=0.6% | val_coord=-8.6251 CTC_acc=0.0% (best=0.0%) | 3.8s
+P1   2/50 | ctc_loss=3.279 train_acc=0.0% | val_coord=-8.6274 CTC_acc=0.0% (best=0.0%) | 3.3s
+P1   3/50 | ctc_loss=3.243 train_acc=0.0% | val_coord=-8.6239 CTC_acc=0.0% (best=0.0%) | 3.4s
+P1   4/50 | ctc_loss=3.226 train_acc=0.0% | val_coord=-8.6249 CTC_acc=0.0% (best=0.0%) | 3.3s
+P1   5/50 | ctc_loss=3.202 train_acc=0.0% | val_coord=-8.6232 CTC_acc=0.0% (best=0.0%) | 3.3s
+P1   6/50 | ctc_loss=3.181 train_acc=0.0% | val_coord=-8.6257 CTC_acc=0.0% (best=0.0%) | 3.3s
+P1   7/50 | ctc_loss=3.157 train_acc=0.0% | val_coord=-8.6239 CTC_acc=0.0% (best=0.0%) | 3.3s
+P1   8/50 | ctc_loss=3.111 train_acc=0.0% | val_coord=-8.6238 CTC_acc=0.5% (best=0.5%) | 3.4s *BEST*
+P1   9/50 | ctc_loss=2.977 train_acc=1.4% | val_coord=-8.6217 CTC_acc=1.6% (best=1.6%) | 3.3s *BEST*
+P1  10/50 | ctc_loss=2.837 train_acc=1.6% | val_coord=-8.6263 CTC_acc=1.6% (best=1.6%) | 3.4s *BEST*
+P1  11/50 | ctc_loss=2.696 train_acc=1.6% | val_coord=-8.6253 CTC_acc=1.9% (best=1.9%) | 3.4s *BEST*
+P1  12/50 | ctc_loss=2.524 train_acc=1.9% | val_coord=-8.6241 CTC_acc=2.2% (best=2.2%) | 3.3s *BEST*
+P1  13/50 | ctc_loss=2.309 train_acc=2.5% | val_coord=-8.6266 CTC_acc=3.7% (best=3.7%) | 3.4s *BEST*
+P1  14/50 | ctc_loss=2.072 train_acc=3.7% | val_coord=-8.6268 CTC_acc=4.9% (best=4.9%) | 3.4s *BEST*
+P1  15/50 | ctc_loss=1.832 train_acc=5.5% | val_coord=-8.6244 CTC_acc=6.5% (best=6.5%) | 3.4s *BEST*
+P1  16/50 | ctc_loss=1.622 train_acc=7.3% | val_coord=-8.6253 CTC_acc=8.1% (best=8.1%) | 3.4s *BEST*
+P1  17/50 | ctc_loss=1.452 train_acc=9.4% | val_coord=-8.6276 CTC_acc=11.6% (best=11.6%) | 3.3s *BEST*
+P1  18/50 | ctc_loss=1.310 train_acc=12.1% | val_coord=-8.6259 CTC_acc=14.5% (best=14.5%) | 3.4s *BEST*
+P1  19/50 | ctc_loss=1.207 train_acc=15.0% | val_coord=-8.6249 CTC_acc=17.9% (best=17.9%) | 3.4s *BEST*
+P1  20/50 | ctc_loss=1.123 train_acc=18.0% | val_coord=-8.6267 CTC_acc=22.4% (best=22.4%) | 3.4s *BEST*
+P1  21/50 | ctc_loss=1.059 train_acc=20.5% | val_coord=-8.6275 CTC_acc=25.1% (best=25.1%) | 3.4s *BEST*
+P1  22/50 | ctc_loss=0.997 train_acc=22.6% | val_coord=-8.6265 CTC_acc=25.6% (best=25.6%) | 3.4s *BEST*
+P1  23/50 | ctc_loss=0.952 train_acc=24.3% | val_coord=-8.6249 CTC_acc=30.0% (best=30.0%) | 3.4s *BEST*
+P1  24/50 | ctc_loss=0.910 train_acc=25.8% | val_coord=-8.6272 CTC_acc=31.8% (best=31.8%) | 3.4s *BEST*
+P1  25/50 | ctc_loss=0.875 train_acc=27.8% | val_coord=-8.6254 CTC_acc=31.5% (best=31.8%) | 3.4s
+P1  26/50 | ctc_loss=0.846 train_acc=29.5% | val_coord=-8.6257 CTC_acc=35.5% (best=35.5%) | 3.4s *BEST*
+P1  27/50 | ctc_loss=0.818 train_acc=30.7% | val_coord=-8.6256 CTC_acc=37.3% (best=37.3%) | 3.4s *BEST*
+P1  28/50 | ctc_loss=0.796 train_acc=32.3% | val_coord=-8.6265 CTC_acc=39.1% (best=39.1%) | 3.4s *BEST*
+P1  29/50 | ctc_loss=0.771 train_acc=33.4% | val_coord=-8.6247 CTC_acc=38.7% (best=39.1%) | 3.4s
+P1  30/50 | ctc_loss=0.752 train_acc=34.6% | val_coord=-8.6256 CTC_acc=41.0% (best=41.0%) | 3.4s *BEST*
+P1  31/50 | ctc_loss=0.733 train_acc=35.7% | val_coord=-8.6244 CTC_acc=40.0% (best=41.0%) | 3.4s
+P1  32/50 | ctc_loss=0.717 train_acc=36.5% | val_coord=-8.6254 CTC_acc=41.3% (best=41.3%) | 3.4s *BEST*
+P1  33/50 | ctc_loss=0.707 train_acc=36.9% | val_coord=-8.6254 CTC_acc=41.3% (best=41.3%) | 3.3s
+P1  34/50 | ctc_loss=0.693 train_acc=37.8% | val_coord=-8.6253 CTC_acc=41.6% (best=41.6%) | 3.4s *BEST*
+P1  35/50 | ctc_loss=0.686 train_acc=38.5% | val_coord=-8.6286 CTC_acc=43.6% (best=43.6%) | 3.4s *BEST*
+P1  36/50 | ctc_loss=0.676 train_acc=38.9% | val_coord=-8.6258 CTC_acc=43.1% (best=43.6%) | 3.4s
+P1  37/50 | ctc_loss=0.668 train_acc=39.3% | val_coord=-8.6265 CTC_acc=42.5% (best=43.6%) | 3.4s
+P1  38/50 | ctc_loss=0.664 train_acc=39.2% | val_coord=-8.6248 CTC_acc=43.9% (best=43.9%) | 3.4s *BEST*
+P1  39/50 | ctc_loss=0.657 train_acc=39.9% | val_coord=-8.6266 CTC_acc=44.4% (best=44.4%) | 3.4s *BEST*
+P1  40/50 | ctc_loss=0.650 train_acc=40.0% | val_coord=-8.6239 CTC_acc=44.8% (best=44.8%) | 3.4s *BEST*
+P1  41/50 | ctc_loss=0.649 train_acc=39.8% | val_coord=-8.6251 CTC_acc=44.3% (best=44.8%) | 3.4s
+P1  42/50 | ctc_loss=0.646 train_acc=40.2% | val_coord=-8.6269 CTC_acc=45.5% (best=45.5%) | 3.4s *BEST*
+P1  43/50 | ctc_loss=0.643 train_acc=40.6% | val_coord=-8.6252 CTC_acc=45.5% (best=45.5%) | 3.4s *BEST*
+P1  44/50 | ctc_loss=0.642 train_acc=40.0% | val_coord=-8.6253 CTC_acc=45.5% (best=45.5%) | 3.4s
+P1  45/50 | ctc_loss=0.638 train_acc=40.9% | val_coord=-8.6251 CTC_acc=45.6% (best=45.6%) | 3.3s *BEST*
+P1  46/50 | ctc_loss=0.640 train_acc=41.1% | val_coord=-8.6257 CTC_acc=45.2% (best=45.6%) | 3.4s
+P1  47/50 | ctc_loss=0.638 train_acc=40.6% | val_coord=-8.6254 CTC_acc=45.6% (best=45.6%) | 3.4s *BEST*
+P1  48/50 | ctc_loss=0.636 train_acc=40.9% | val_coord=-8.6239 CTC_acc=45.3% (best=45.6%) | 3.4s
+P1  49/50 | ctc_loss=0.635 train_acc=40.9% | val_coord=-8.6267 CTC_acc=45.6% (best=45.6%) | 3.4s
+P1  50/50 | ctc_loss=0.637 train_acc=40.3% | val_coord=-8.6244 CTC_acc=45.6% (best=45.6%) | 3.4s
+
+Phase 1 done. CTC accuracy: 45.6%
+
+--- PHASE 2: Joint training (200 epochs, VAE unfrozen) ---
+LR: VAE=0.0001, CTC=0.0005
+P2   1/200 | loss=-0.7366 coord=-4.2065 pen=0.0141 kl=1907.1 ctc=0.654 style=1.519 | val_coord=-5.9806 CTC_acc=45.8% (best=45.8%) | 4.6s *BEST*
+P2   2/200 | loss=-3.8005 coord=-7.1243 pen=0.0142 kl=1899.3 ctc=0.626 style=1.475 | val_coord=-7.9435 CTC_acc=45.6% (best=45.8%) | 4.2s
+P2   3/200 | loss=-4.6462 coord=-7.9126 pen=0.0141 kl=1897.8 ctc=0.615 style=1.466 | val_coord=-8.1392 CTC_acc=45.5% (best=45.8%) | 4.2s
+P2   4/200 | loss=-4.8739 coord=-8.0846 pen=0.0144 kl=1897.0 ctc=0.603 style=1.475 | val_coord=-8.1751 CTC_acc=48.0% (best=48.0%) | 4.2s *BEST*
+P2   5/200 | loss=-4.9776 coord=-8.1409 pen=0.0141 kl=1896.4 ctc=0.594 style=1.477 | val_coord=-8.2455 CTC_acc=48.2% (best=48.2%) | 4.2s *BEST*
+P2   6/200 | loss=-5.0196 coord=-8.1402 pen=0.0143 kl=1897.8 ctc=0.585 style=1.470 | val_coord=-8.3165 CTC_acc=47.4% (best=48.2%) | 4.2s
+P2   7/200 | loss=-5.1339 coord=-8.2250 pen=0.0142 kl=1899.1 ctc=0.579 style=1.479 | val_coord=-8.3508 CTC_acc=48.8% (best=48.8%) | 4.2s *BEST*
+P2   8/200 | loss=-5.3457 coord=-8.3595 pen=0.0143 kl=1897.5 ctc=0.564 style=1.461 | val_coord=-8.4350 CTC_acc=49.8% (best=49.8%) | 4.2s *BEST*
+P2   9/200 | loss=-5.3909 coord=-8.3720 pen=0.0142 kl=1899.7 ctc=0.557 style=1.466 | val_coord=-8.4880 CTC_acc=51.1% (best=51.1%) | 4.1s *BEST*
+P2  10/200 | loss=-5.4283 coord=-8.3848 pen=0.0141 kl=1900.9 ctc=0.553 style=1.467 | val_coord=-8.4694 CTC_acc=50.4% (best=51.1%) | 4.2s
+P2  11/200 | loss=-5.4673 coord=-8.3863 pen=0.0143 kl=1901.5 ctc=0.545 style=1.464 | val_coord=-8.5000 CTC_acc=50.9% (best=51.1%) | 4.1s
+P2  12/200 | loss=-5.5092 coord=-8.3989 pen=0.0142 kl=1900.6 ctc=0.539 style=1.451 | val_coord=-8.4776 CTC_acc=52.0% (best=52.0%) | 4.1s *BEST*
+P2  13/200 | loss=-5.5287 coord=-8.3932 pen=0.0143 kl=1901.9 ctc=0.534 style=1.469 | val_coord=-8.4914 CTC_acc=51.8% (best=52.0%) | 4.2s
+P2  14/200 | loss=-5.5663 coord=-8.3966 pen=0.0142 kl=1902.2 ctc=0.527 style=1.465 | val_coord=-8.4629 CTC_acc=51.9% (best=52.0%) | 4.2s
+P2  15/200 | loss=-5.5984 coord=-8.3960 pen=0.0141 kl=1901.8 ctc=0.521 style=1.469 | val_coord=-8.5018 CTC_acc=52.6% (best=52.6%) | 4.1s *BEST*
+P2  16/200 | loss=-5.6061 coord=-8.3991 pen=0.0142 kl=1903.2 ctc=0.520 style=1.472 | val_coord=-8.4839 CTC_acc=52.2% (best=52.6%) | 4.2s
+P2  17/200 | loss=-5.6429 coord=-8.4008 pen=0.0140 kl=1902.7 ctc=0.513 style=1.470 | val_coord=-8.5127 CTC_acc=52.5% (best=52.6%) | 4.1s
+P2  18/200 | loss=-5.6494 coord=-8.3954 pen=0.0142 kl=1903.7 ctc=0.511 style=1.460 | val_coord=-8.4778 CTC_acc=53.0% (best=53.0%) | 4.1s *BEST*
+P2  19/200 | loss=-5.6881 coord=-8.3964 pen=0.0143 kl=1902.7 ctc=0.503 style=1.471 | val_coord=-8.4854 CTC_acc=53.2% (best=53.2%) | 4.1s *BEST*
+P2  20/200 | loss=-5.7017 coord=-8.3960 pen=0.0141 kl=1903.8 ctc=0.500 style=1.469 | val_coord=-8.4880 CTC_acc=53.9% (best=53.9%) | 4.2s *BEST*
+P2  21/200 | loss=-5.7373 coord=-8.4000 pen=0.0141 kl=1904.7 ctc=0.494 style=1.476 | val_coord=-8.4606 CTC_acc=54.3% (best=54.3%) | 4.1s *BEST*
+P2  22/200 | loss=-5.7333 coord=-8.3908 pen=0.0141 kl=1905.4 ctc=0.493 style=1.469 | val_coord=-8.5082 CTC_acc=54.9% (best=54.9%) | 4.2s *BEST*
+P2  23/200 | loss=-5.7773 coord=-8.3970 pen=0.0142 kl=1904.3 ctc=0.485 style=1.463 | val_coord=-8.4484 CTC_acc=53.9% (best=54.9%) | 4.2s
+P2  24/200 | loss=-5.7910 coord=-8.3933 pen=0.0140 kl=1906.0 ctc=0.482 style=1.458 | val_coord=-8.4898 CTC_acc=55.5% (best=55.5%) | 4.2s *BEST*
+P2  25/200 | loss=-5.8198 coord=-8.3938 pen=0.0141 kl=1904.9 ctc=0.476 style=1.458 | val_coord=-8.4807 CTC_acc=55.7% (best=55.7%) | 4.1s *BEST*
+P2  26/200 | loss=-5.8304 coord=-8.3922 pen=0.0140 kl=1906.5 ctc=0.474 style=1.460 | val_coord=-8.5068 CTC_acc=54.5% (best=55.7%) | 4.1s
+P2  27/200 | loss=-5.8663 coord=-8.3977 pen=0.0141 kl=1905.0 ctc=0.467 style=1.467 | val_coord=-8.4456 CTC_acc=56.8% (best=56.8%) | 4.1s *BEST*

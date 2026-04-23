@@ -1,0 +1,201 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Device: cuda
+GPU: NVIDIA GH200 480GB
+VRAM: 101.5 GB
+
+Loading IAM-OnDB...
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 13201 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Samples with text: 12187/12195
+Split: 9677 train, 2518 val
+Loaded pretrained InkVAE from /lambda/nfs/CS156-Final/experiments/best_ink_vae_v2.pt (30/30 params)
+InkVAE: 1,027,668 params | CTC head: 713,169 params | Total: 1,740,837
+
+Resumed from ink_vae_ctc_74pct.pt: CTC_acc=74.1%, coord=-8.6425
+Skipping Phase 1, going straight to Phase 2.
+
+--- PHASE 2: Joint training (200 epochs, VAE unfrozen) ---
+LR: VAE=0.0001, CTC=0.0005
+P2   1/200 | loss=-3.1070 coord=-4.3721 pen=0.0148 kl=1934.2 ctc=0.213 style=1.505 | val_coord=-5.6976 CTC_acc=73.2% (best=74.1%) | 5.1s
+P2   2/200 | loss=-4.8171 coord=-6.0261 pen=0.0146 kl=1928.4 ctc=0.202 style=1.505 | val_coord=-6.5225 CTC_acc=72.5% (best=74.1%) | 4.2s
+P2   3/200 | loss=-5.9499 coord=-7.1462 pen=0.0148 kl=1927.1 ctc=0.199 style=1.500 | val_coord=-7.8241 CTC_acc=73.8% (best=74.1%) | 4.2s
+P2   4/200 | loss=-6.6181 coord=-7.8018 pen=0.0145 kl=1924.9 ctc=0.197 style=1.513 | val_coord=-8.3317 CTC_acc=73.7% (best=74.1%) | 4.2s
+P2   5/200 | loss=-6.2792 coord=-7.4575 pen=0.0149 kl=1925.3 ctc=0.196 style=1.499 | val_coord=-7.0850 CTC_acc=73.8% (best=74.1%) | 4.2s
+P2   6/200 | loss=-6.3674 coord=-7.5467 pen=0.0147 kl=1922.7 ctc=0.196 style=1.504 | val_coord=-8.1944 CTC_acc=73.7% (best=74.1%) | 4.2s
+P2   7/200 | loss=-6.9623 coord=-8.1414 pen=0.0148 kl=1922.0 ctc=0.196 style=1.506 | val_coord=-8.4710 CTC_acc=73.9% (best=74.1%) | 4.2s
+P2   8/200 | loss=-7.1103 coord=-8.2860 pen=0.0148 kl=1920.5 ctc=0.196 style=1.491 | val_coord=-8.4613 CTC_acc=73.8% (best=74.1%) | 4.1s
+P2   9/200 | loss=-7.2032 coord=-8.3630 pen=0.0148 kl=1921.4 ctc=0.192 style=1.496 | val_coord=-8.4778 CTC_acc=73.5% (best=74.1%) | 4.2s
+P2  10/200 | loss=-7.2195 coord=-8.3756 pen=0.0146 kl=1922.5 ctc=0.192 style=1.495 | val_coord=-8.5063 CTC_acc=74.1% (best=74.1%) | 4.2s
+P2  11/200 | loss=-7.2254 coord=-8.3828 pen=0.0147 kl=1921.8 ctc=0.192 style=1.488 | val_coord=-8.5083 CTC_acc=73.7% (best=74.1%) | 4.2s
+P2  12/200 | loss=-7.2240 coord=-8.3846 pen=0.0146 kl=1922.6 ctc=0.192 style=1.503 | val_coord=-8.4987 CTC_acc=73.2% (best=74.1%) | 4.2s
+P2  13/200 | loss=-7.2299 coord=-8.3843 pen=0.0147 kl=1922.9 ctc=0.191 style=1.496 | val_coord=-8.4997 CTC_acc=73.9% (best=74.1%) | 4.2s
+P2  14/200 | loss=-7.2321 coord=-8.3859 pen=0.0148 kl=1922.6 ctc=0.191 style=1.501 | val_coord=-8.5209 CTC_acc=74.0% (best=74.1%) | 4.1s
+P2  15/200 | loss=-7.2350 coord=-8.3856 pen=0.0148 kl=1923.3 ctc=0.190 style=1.494 | val_coord=-8.4734 CTC_acc=73.9% (best=74.1%) | 4.2s
+P2  16/200 | loss=-7.2352 coord=-8.3835 pen=0.0147 kl=1923.0 ctc=0.190 style=1.486 | val_coord=-8.5184 CTC_acc=74.0% (best=74.1%) | 4.1s
+P2  17/200 | loss=-7.2360 coord=-8.3809 pen=0.0147 kl=1924.2 ctc=0.190 style=1.481 | val_coord=-8.4807 CTC_acc=74.3% (best=74.3%) | 4.2s *BEST*
+P2  18/200 | loss=-7.2391 coord=-8.3822 pen=0.0146 kl=1923.6 ctc=0.189 style=1.490 | val_coord=-8.5478 CTC_acc=73.7% (best=74.3%) | 4.2s
+P2  19/200 | loss=-7.2277 coord=-8.3789 pen=0.0146 kl=1923.2 ctc=0.191 style=1.498 | val_coord=-8.4549 CTC_acc=73.9% (best=74.3%) | 4.2s
+P2  20/200 | loss=-7.2508 coord=-8.3813 pen=0.0146 kl=1924.4 ctc=0.186 style=1.501 | val_coord=-8.5463 CTC_acc=74.5% (best=74.5%) | 4.2s *BEST*
+P2  21/200 | loss=-7.2361 coord=-8.3701 pen=0.0146 kl=1925.6 ctc=0.187 style=1.483 | val_coord=-8.4411 CTC_acc=74.3% (best=74.5%) | 4.2s
+P2  22/200 | loss=-7.2496 coord=-8.3826 pen=0.0145 kl=1924.3 ctc=0.187 style=1.485 | val_coord=-8.5358 CTC_acc=74.2% (best=74.5%) | 4.2s
+P2  23/200 | loss=-7.2429 coord=-8.3780 pen=0.0146 kl=1925.3 ctc=0.188 style=1.486 | val_coord=-8.4840 CTC_acc=74.4% (best=74.5%) | 4.2s
+P2  24/200 | loss=-7.2516 coord=-8.3816 pen=0.0148 kl=1924.8 ctc=0.186 style=1.498 | val_coord=-8.5316 CTC_acc=74.6% (best=74.6%) | 4.2s *BEST*
+P2  25/200 | loss=-7.2361 coord=-8.3734 pen=0.0146 kl=1924.8 ctc=0.188 style=1.499 | val_coord=-8.4556 CTC_acc=74.2% (best=74.6%) | 4.2s
+P2  26/200 | loss=-7.2516 coord=-8.3769 pen=0.0147 kl=1925.0 ctc=0.186 style=1.486 | val_coord=-8.5410 CTC_acc=74.6% (best=74.6%) | 4.2s
+P2  27/200 | loss=-7.2601 coord=-8.3813 pen=0.0147 kl=1925.9 ctc=0.185 style=1.490 | val_coord=-8.4771 CTC_acc=74.1% (best=74.6%) | 4.2s
+P2  28/200 | loss=-7.2520 coord=-8.3785 pen=0.0146 kl=1924.5 ctc=0.186 style=1.486 | val_coord=-8.5370 CTC_acc=74.5% (best=74.6%) | 4.2s
+P2  29/200 | loss=-7.2478 coord=-8.3753 pen=0.0146 kl=1925.2 ctc=0.186 style=1.491 | val_coord=-8.4725 CTC_acc=74.2% (best=74.6%) | 4.1s
+P2  30/200 | loss=-7.2535 coord=-8.3760 pen=0.0146 kl=1925.1 ctc=0.185 style=1.492 | val_coord=-8.5450 CTC_acc=74.4% (best=74.6%) | 4.2s
+P2  31/200 | loss=-7.2551 coord=-8.3767 pen=0.0147 kl=1925.9 ctc=0.185 style=1.493 | val_coord=-8.4724 CTC_acc=74.9% (best=74.9%) | 4.2s *BEST*
+P2  32/200 | loss=-7.2599 coord=-8.3760 pen=0.0145 kl=1925.6 ctc=0.184 style=1.483 | val_coord=-8.5201 CTC_acc=74.8% (best=74.9%) | 4.2s
+P2  33/200 | loss=-7.2711 coord=-8.3816 pen=0.0146 kl=1924.6 ctc=0.183 style=1.489 | val_coord=-8.4805 CTC_acc=74.0% (best=74.9%) | 4.2s
+P2  34/200 | loss=-7.2618 coord=-8.3721 pen=0.0146 kl=1926.6 ctc=0.182 style=1.494 | val_coord=-8.5264 CTC_acc=74.3% (best=74.9%) | 4.2s
+P2  35/200 | loss=-7.2659 coord=-8.3771 pen=0.0147 kl=1926.1 ctc=0.182 style=1.501 | val_coord=-8.4993 CTC_acc=75.0% (best=75.0%) | 4.2s *BEST*
+P2  36/200 | loss=-7.2606 coord=-8.3744 pen=0.0147 kl=1925.3 ctc=0.183 style=1.481 | val_coord=-8.5328 CTC_acc=74.5% (best=75.0%) | 4.1s
+P2  37/200 | loss=-7.2707 coord=-8.3797 pen=0.0146 kl=1924.9 ctc=0.182 style=1.482 | val_coord=-8.4995 CTC_acc=74.9% (best=75.0%) | 4.1s
+P2  38/200 | loss=-7.2714 coord=-8.3798 pen=0.0146 kl=1925.5 ctc=0.182 style=1.488 | val_coord=-8.5472 CTC_acc=74.0% (best=75.0%) | 4.2s
+P2  39/200 | loss=-7.2691 coord=-8.3753 pen=0.0146 kl=1925.6 ctc=0.182 style=1.483 | val_coord=-8.4909 CTC_acc=74.3% (best=75.0%) | 4.2s
+P2  40/200 | loss=-7.2768 coord=-8.3807 pen=0.0149 kl=1924.1 ctc=0.181 style=1.501 | val_coord=-8.4979 CTC_acc=74.0% (best=75.0%) | 4.2s
+P2  41/200 | loss=-7.2921 coord=-8.3812 pen=0.0146 kl=1926.4 ctc=0.179 style=1.481 | val_coord=-8.5033 CTC_acc=73.0% (best=75.0%) | 4.2s
+P2  42/200 | loss=-7.2895 coord=-8.3856 pen=0.0146 kl=1926.3 ctc=0.180 style=1.484 | val_coord=-8.5214 CTC_acc=73.1% (best=75.0%) | 4.1s
+P2  43/200 | loss=-7.2837 coord=-8.3831 pen=0.0146 kl=1925.8 ctc=0.180 style=1.489 | val_coord=-8.5064 CTC_acc=73.8% (best=75.0%) | 4.2s
+P2  44/200 | loss=-7.2899 coord=-8.3870 pen=0.0146 kl=1925.7 ctc=0.180 style=1.497 | val_coord=-8.5093 CTC_acc=74.4% (best=75.0%) | 4.2s
+P2  45/200 | loss=-7.2979 coord=-8.3884 pen=0.0146 kl=1925.9 ctc=0.179 style=1.481 | val_coord=-8.5199 CTC_acc=75.0% (best=75.0%) | 4.2s
+P2  46/200 | loss=-7.2932 coord=-8.3850 pen=0.0147 kl=1925.5 ctc=0.179 style=1.486 | val_coord=-8.5314 CTC_acc=74.0% (best=75.0%) | 4.2s
+P2  47/200 | loss=-7.3075 coord=-8.3908 pen=0.0145 kl=1925.3 ctc=0.177 style=1.481 | val_coord=-8.5188 CTC_acc=74.2% (best=75.0%) | 4.1s
+P2  48/200 | loss=-7.3181 coord=-8.3941 pen=0.0144 kl=1924.8 ctc=0.176 style=1.496 | val_coord=-8.5395 CTC_acc=74.0% (best=75.0%) | 4.1s
+P2  49/200 | loss=-7.3164 coord=-8.3933 pen=0.0144 kl=1926.5 ctc=0.176 style=1.469 | val_coord=-8.5017 CTC_acc=74.4% (best=75.0%) | 4.2s
+P2  50/200 | loss=-7.3213 coord=-8.3964 pen=0.0145 kl=1926.1 ctc=0.176 style=1.487 | val_coord=-8.5361 CTC_acc=74.9% (best=75.0%) | 4.2s
+P2  51/200 | loss=-7.3240 coord=-8.3996 pen=0.0144 kl=1926.6 ctc=0.176 style=1.488 | val_coord=-8.5158 CTC_acc=74.4% (best=75.0%) | 4.2s
+P2  52/200 | loss=-7.3300 coord=-8.3995 pen=0.0145 kl=1926.3 ctc=0.174 style=1.493 | val_coord=-8.5458 CTC_acc=75.0% (best=75.0%) | 4.2s
+P2  53/200 | loss=-7.3361 coord=-8.3992 pen=0.0145 kl=1926.2 ctc=0.173 style=1.478 | val_coord=-8.4981 CTC_acc=75.1% (best=75.1%) | 4.4s *BEST*
+P2  54/200 | loss=-7.3245 coord=-8.3936 pen=0.0146 kl=1926.6 ctc=0.174 style=1.488 | val_coord=-8.5383 CTC_acc=75.0% (best=75.1%) | 4.1s
+P2  55/200 | loss=-7.3286 coord=-8.3965 pen=0.0146 kl=1926.4 ctc=0.174 style=1.489 | val_coord=-8.5638 CTC_acc=73.3% (best=75.1%) | 4.2s
+P2  56/200 | loss=-7.3400 coord=-8.4004 pen=0.0144 kl=1928.0 ctc=0.172 style=1.499 | val_coord=-8.5171 CTC_acc=73.9% (best=75.1%) | 4.2s
+P2  57/200 | loss=-7.3383 coord=-8.4010 pen=0.0145 kl=1927.5 ctc=0.173 style=1.474 | val_coord=-8.5524 CTC_acc=74.5% (best=75.1%) | 4.1s
+P2  58/200 | loss=-7.3463 coord=-8.4048 pen=0.0144 kl=1926.1 ctc=0.172 style=1.485 | val_coord=-8.5405 CTC_acc=74.5% (best=75.1%) | 4.2s
+P2  59/200 | loss=-7.3541 coord=-8.4071 pen=0.0144 kl=1928.1 ctc=0.171 style=1.477 | val_coord=-8.5525 CTC_acc=75.1% (best=75.1%) | 4.2s
+P2  60/200 | loss=-7.3618 coord=-8.4168 pen=0.0145 kl=1926.1 ctc=0.171 style=1.494 | val_coord=-8.5404 CTC_acc=74.8% (best=75.1%) | 4.2s
+P2  61/200 | loss=-7.3665 coord=-8.4170 pen=0.0143 kl=1927.1 ctc=0.171 style=1.498 | val_coord=-8.5249 CTC_acc=74.1% (best=75.1%) | 4.1s
+P2  62/200 | loss=-7.3649 coord=-8.4157 pen=0.0144 kl=1927.3 ctc=0.171 style=1.490 | val_coord=-8.5655 CTC_acc=74.2% (best=75.1%) | 4.2s
+P2  63/200 | loss=-7.3788 coord=-8.4221 pen=0.0144 kl=1926.6 ctc=0.169 style=1.490 | val_coord=-8.5020 CTC_acc=75.2% (best=75.2%) | 4.2s *BEST*
+P2  64/200 | loss=-7.3826 coord=-8.4231 pen=0.0144 kl=1926.7 ctc=0.169 style=1.486 | val_coord=-8.5608 CTC_acc=75.0% (best=75.2%) | 4.1s
+P2  65/200 | loss=-7.3652 coord=-8.4102 pen=0.0144 kl=1926.8 ctc=0.170 style=1.490 | val_coord=-8.4948 CTC_acc=75.1% (best=75.2%) | 4.1s
+P2  66/200 | loss=-7.3565 coord=-8.3994 pen=0.0145 kl=1927.6 ctc=0.169 style=1.486 | val_coord=-8.5005 CTC_acc=75.2% (best=75.2%) | 4.2s *BEST*
+P2  67/200 | loss=-7.3150 coord=-8.3478 pen=0.0144 kl=1928.2 ctc=0.167 style=1.484 | val_coord=-8.3799 CTC_acc=75.4% (best=75.4%) | 4.2s *BEST*
+P2  68/200 | loss=-7.2061 coord=-8.2428 pen=0.0144 kl=1928.2 ctc=0.168 style=1.479 | val_coord=-8.5318 CTC_acc=74.0% (best=75.4%) | 4.2s
+P2  69/200 | loss=-7.2418 coord=-8.2870 pen=0.0145 kl=1927.0 ctc=0.170 style=1.479 | val_coord=-8.2840 CTC_acc=74.8% (best=75.4%) | 4.2s
+P2  70/200 | loss=-7.2509 coord=-8.2903 pen=0.0145 kl=1928.3 ctc=0.169 style=1.477 | val_coord=-8.4048 CTC_acc=75.0% (best=75.4%) | 4.2s
+P2  71/200 | loss=-7.2540 coord=-8.2919 pen=0.0145 kl=1929.2 ctc=0.168 style=1.494 | val_coord=-8.5430 CTC_acc=74.8% (best=75.4%) | 4.2s
+P2  72/200 | loss=-6.9190 coord=-7.9863 pen=0.0145 kl=1928.7 ctc=0.174 style=1.478 | val_coord=-7.0497 CTC_acc=74.2% (best=75.4%) | 4.1s
+P2  73/200 | loss=-6.4805 coord=-7.5601 pen=0.0143 kl=1928.1 ctc=0.177 style=1.482 | val_coord=-6.7193 CTC_acc=73.7% (best=75.4%) | 4.2s
+P2  74/200 | loss=-5.5375 coord=-6.6258 pen=0.0144 kl=1926.6 ctc=0.178 style=1.495 | val_coord=-7.5126 CTC_acc=74.3% (best=75.4%) | 4.2s
+P2  75/200 | loss=-6.5603 coord=-7.6889 pen=0.0145 kl=1920.9 ctc=0.186 style=1.484 | val_coord=-7.4771 CTC_acc=74.0% (best=75.4%) | 4.1s
+P2  76/200 | loss=-6.3142 coord=-7.7047 pen=0.0143 kl=1918.8 ctc=0.239 style=1.480 | val_coord=-7.9158 CTC_acc=68.7% (best=75.4%) | 4.2s
+P2  77/200 | loss=-6.7116 coord=-7.8994 pen=0.0144 kl=1914.9 ctc=0.198 style=1.497 | val_coord=-8.0487 CTC_acc=73.8% (best=75.4%) | 4.1s
+P2  78/200 | loss=-6.9969 coord=-8.0725 pen=0.0145 kl=1915.8 ctc=0.176 style=1.472 | val_coord=-8.2334 CTC_acc=74.6% (best=75.4%) | 4.2s
+P2  79/200 | loss=-7.1654 coord=-8.2015 pen=0.0143 kl=1915.3 ctc=0.168 style=1.494 | val_coord=-8.3186 CTC_acc=74.8% (best=75.4%) | 4.2s
+P2  80/200 | loss=-6.9961 coord=-8.0207 pen=0.0144 kl=1914.7 ctc=0.166 style=1.482 | val_coord=-7.5931 CTC_acc=75.2% (best=75.4%) | 4.1s
+P2  81/200 | loss=-6.4336 coord=-7.4398 pen=0.0143 kl=1912.8 ctc=0.162 style=1.471 | val_coord=-7.6973 CTC_acc=75.8% (best=75.8%) | 4.2s *BEST*
+P2  82/200 | loss=-7.1070 coord=-8.1024 pen=0.0144 kl=1911.7 ctc=0.160 style=1.485 | val_coord=-8.2896 CTC_acc=75.2% (best=75.8%) | 4.2s
+P2  83/200 | loss=-7.2666 coord=-8.2582 pen=0.0143 kl=1909.9 ctc=0.160 style=1.464 | val_coord=-8.3979 CTC_acc=75.4% (best=75.8%) | 4.2s
+P2  84/200 | loss=-7.3588 coord=-8.3468 pen=0.0144 kl=1910.0 ctc=0.158 style=1.480 | val_coord=-8.4623 CTC_acc=75.6% (best=75.8%) | 4.2s
+P2  85/200 | loss=-7.4045 coord=-8.3849 pen=0.0143 kl=1909.4 ctc=0.157 style=1.481 | val_coord=-8.5142 CTC_acc=75.0% (best=75.8%) | 4.2s
+P2  86/200 | loss=-7.4418 coord=-8.4183 pen=0.0142 kl=1910.6 ctc=0.156 style=1.476 | val_coord=-8.5122 CTC_acc=75.2% (best=75.8%) | 4.1s
+P2  87/200 | loss=-7.4642 coord=-8.4378 pen=0.0142 kl=1909.6 ctc=0.156 style=1.474 | val_coord=-8.5693 CTC_acc=75.6% (best=75.8%) | 4.2s
+P2  88/200 | loss=-7.4905 coord=-8.4594 pen=0.0141 kl=1910.3 ctc=0.155 style=1.471 | val_coord=-8.5455 CTC_acc=75.9% (best=75.9%) | 4.2s *BEST*
+P2  89/200 | loss=-7.5052 coord=-8.4708 pen=0.0142 kl=1909.5 ctc=0.154 style=1.479 | val_coord=-8.6133 CTC_acc=76.0% (best=76.0%) | 4.1s *BEST*
+P2  90/200 | loss=-7.5229 coord=-8.4894 pen=0.0142 kl=1911.0 ctc=0.154 style=1.481 | val_coord=-8.5747 CTC_acc=75.8% (best=76.0%) | 4.2s
+P2  91/200 | loss=-7.5437 coord=-8.4992 pen=0.0142 kl=1911.0 ctc=0.152 style=1.473 | val_coord=-8.6212 CTC_acc=75.6% (best=76.0%) | 4.2s
+P2  92/200 | loss=-7.5517 coord=-8.5113 pen=0.0143 kl=1909.5 ctc=0.153 style=1.471 | val_coord=-8.6083 CTC_acc=75.5% (best=76.0%) | 4.4s
+P2  93/200 | loss=-7.5549 coord=-8.5127 pen=0.0142 kl=1910.9 ctc=0.153 style=1.474 | val_coord=-8.6384 CTC_acc=75.9% (best=76.0%) | 4.2s
+P2  94/200 | loss=-7.5631 coord=-8.5260 pen=0.0142 kl=1910.8 ctc=0.154 style=1.470 | val_coord=-8.6228 CTC_acc=76.2% (best=76.2%) | 4.2s *BEST*
+P2  95/200 | loss=-7.5781 coord=-8.5300 pen=0.0141 kl=1911.0 ctc=0.151 style=1.476 | val_coord=-8.6617 CTC_acc=76.1% (best=76.2%) | 4.2s
+P2  96/200 | loss=-7.5824 coord=-8.5388 pen=0.0142 kl=1913.3 ctc=0.152 style=1.474 | val_coord=-8.6355 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2  97/200 | loss=-7.5940 coord=-8.5402 pen=0.0143 kl=1912.3 ctc=0.150 style=1.480 | val_coord=-8.6561 CTC_acc=75.6% (best=76.2%) | 4.2s
+P2  98/200 | loss=-7.5989 coord=-8.5507 pen=0.0142 kl=1912.2 ctc=0.151 style=1.475 | val_coord=-8.6691 CTC_acc=75.5% (best=76.2%) | 4.2s
+P2  99/200 | loss=-7.6154 coord=-8.5557 pen=0.0142 kl=1912.1 ctc=0.149 style=1.467 | val_coord=-8.6690 CTC_acc=75.4% (best=76.2%) | 4.2s
+P2 100/200 | loss=-7.6178 coord=-8.5641 pen=0.0142 kl=1912.6 ctc=0.150 style=1.469 | val_coord=-8.6673 CTC_acc=75.4% (best=76.2%) | 4.2s
+P2 101/200 | loss=-7.6124 coord=-8.5601 pen=0.0142 kl=1914.4 ctc=0.151 style=1.472 | val_coord=-8.6907 CTC_acc=75.3% (best=76.2%) | 4.1s
+P2 102/200 | loss=-7.6184 coord=-8.5663 pen=0.0143 kl=1914.6 ctc=0.151 style=1.469 | val_coord=-8.6756 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2 103/200 | loss=-7.6280 coord=-8.5682 pen=0.0142 kl=1915.0 ctc=0.149 style=1.481 | val_coord=-8.6878 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2 104/200 | loss=-7.6277 coord=-8.5730 pen=0.0143 kl=1914.9 ctc=0.150 style=1.463 | val_coord=-8.6938 CTC_acc=75.8% (best=76.2%) | 4.1s
+P2 105/200 | loss=-7.6256 coord=-8.5774 pen=0.0143 kl=1917.1 ctc=0.151 style=1.465 | val_coord=-8.7009 CTC_acc=75.5% (best=76.2%) | 4.2s
+P2 106/200 | loss=-7.6386 coord=-8.5829 pen=0.0142 kl=1916.1 ctc=0.150 style=1.473 | val_coord=-8.6939 CTC_acc=75.5% (best=76.2%) | 4.2s
+P2 107/200 | loss=-7.6546 coord=-8.5903 pen=0.0141 kl=1916.8 ctc=0.148 style=1.464 | val_coord=-8.7071 CTC_acc=75.8% (best=76.2%) | 4.2s
+P2 108/200 | loss=-7.6500 coord=-8.5932 pen=0.0141 kl=1915.6 ctc=0.150 style=1.470 | val_coord=-8.7096 CTC_acc=75.6% (best=76.2%) | 4.2s
+P2 109/200 | loss=-7.6574 coord=-8.5911 pen=0.0143 kl=1918.0 ctc=0.148 style=1.454 | val_coord=-8.7138 CTC_acc=75.5% (best=76.2%) | 4.2s
+P2 110/200 | loss=-7.6569 coord=-8.5954 pen=0.0142 kl=1916.1 ctc=0.149 style=1.459 | val_coord=-8.7188 CTC_acc=75.3% (best=76.2%) | 4.2s
+P2 111/200 | loss=-7.6536 coord=-8.6008 pen=0.0142 kl=1916.8 ctc=0.150 style=1.472 | val_coord=-8.7067 CTC_acc=75.5% (best=76.2%) | 4.2s
+P2 112/200 | loss=-7.6572 coord=-8.5953 pen=0.0142 kl=1919.0 ctc=0.149 style=1.471 | val_coord=-8.7161 CTC_acc=75.6% (best=76.2%) | 4.2s
+P2 113/200 | loss=-7.6719 coord=-8.6066 pen=0.0142 kl=1918.2 ctc=0.148 style=1.471 | val_coord=-8.7409 CTC_acc=75.3% (best=76.2%) | 4.1s
+P2 114/200 | loss=-7.6697 coord=-8.6075 pen=0.0143 kl=1918.5 ctc=0.149 style=1.471 | val_coord=-8.7262 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2 115/200 | loss=-7.6779 coord=-8.6111 pen=0.0142 kl=1919.9 ctc=0.148 style=1.471 | val_coord=-8.7406 CTC_acc=75.6% (best=76.2%) | 4.2s
+P2 116/200 | loss=-7.6927 coord=-8.6205 pen=0.0143 kl=1920.7 ctc=0.147 style=1.467 | val_coord=-8.7304 CTC_acc=75.4% (best=76.2%) | 4.2s
+P2 117/200 | loss=-7.6796 coord=-8.6125 pen=0.0144 kl=1921.0 ctc=0.148 style=1.471 | val_coord=-8.7494 CTC_acc=75.9% (best=76.2%) | 4.2s
+P2 118/200 | loss=-7.6876 coord=-8.6201 pen=0.0142 kl=1921.5 ctc=0.148 style=1.462 | val_coord=-8.7365 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2 119/200 | loss=-7.6856 coord=-8.6213 pen=0.0141 kl=1921.2 ctc=0.148 style=1.470 | val_coord=-8.7486 CTC_acc=76.0% (best=76.2%) | 4.1s
+P2 120/200 | loss=-7.6930 coord=-8.6249 pen=0.0143 kl=1921.8 ctc=0.147 style=1.481 | val_coord=-8.7585 CTC_acc=75.7% (best=76.2%) | 4.2s
+P2 121/200 | loss=-7.6964 coord=-8.6270 pen=0.0143 kl=1922.9 ctc=0.147 style=1.479 | val_coord=-8.7527 CTC_acc=75.8% (best=76.2%) | 4.1s
+P2 122/200 | loss=-7.7047 coord=-8.6335 pen=0.0142 kl=1922.0 ctc=0.147 style=1.478 | val_coord=-8.7558 CTC_acc=75.6% (best=76.2%) | 4.2s
+P2 123/200 | loss=-7.7181 coord=-8.6399 pen=0.0142 kl=1922.7 ctc=0.146 style=1.462 | val_coord=-8.7636 CTC_acc=75.6% (best=76.2%) | 4.5s
+P2 124/200 | loss=-7.7134 coord=-8.6386 pen=0.0143 kl=1923.7 ctc=0.146 style=1.471 | val_coord=-8.7625 CTC_acc=76.1% (best=76.2%) | 8.1s
+P2 125/200 | loss=-7.7124 coord=-8.6417 pen=0.0142 kl=1924.3 ctc=0.147 style=1.475 | val_coord=-8.7609 CTC_acc=76.1% (best=76.2%) | 8.0s
+P2 126/200 | loss=-7.7177 coord=-8.6431 pen=0.0142 kl=1924.5 ctc=0.146 style=1.471 | val_coord=-8.7787 CTC_acc=75.4% (best=76.2%) | 8.0s
+P2 127/200 | loss=-7.7208 coord=-8.6458 pen=0.0142 kl=1924.5 ctc=0.146 style=1.460 | val_coord=-8.7709 CTC_acc=75.7% (best=76.2%) | 8.0s
+P2 128/200 | loss=-7.7116 coord=-8.6465 pen=0.0142 kl=1924.3 ctc=0.148 style=1.462 | val_coord=-8.7732 CTC_acc=75.7% (best=76.2%) | 8.0s
+P2 129/200 | loss=-7.7231 coord=-8.6515 pen=0.0141 kl=1925.4 ctc=0.147 style=1.469 | val_coord=-8.7950 CTC_acc=76.1% (best=76.2%) | 8.0s
+P2 130/200 | loss=-7.7321 coord=-8.6526 pen=0.0141 kl=1926.9 ctc=0.145 style=1.459 | val_coord=-8.7729 CTC_acc=75.7% (best=76.2%) | 8.1s
+P2 131/200 | loss=-7.7248 coord=-8.6480 pen=0.0144 kl=1926.1 ctc=0.146 style=1.475 | val_coord=-8.7647 CTC_acc=75.6% (best=76.2%) | 8.0s
+P2 132/200 | loss=-7.7351 coord=-8.6547 pen=0.0141 kl=1927.4 ctc=0.145 style=1.476 | val_coord=-8.7892 CTC_acc=75.8% (best=76.2%) | 7.7s
+P2 133/200 | loss=-7.7394 coord=-8.6597 pen=0.0142 kl=1927.2 ctc=0.145 style=1.471 | val_coord=-8.7945 CTC_acc=75.7% (best=76.2%) | 8.0s
+P2 134/200 | loss=-7.7496 coord=-8.6663 pen=0.0140 kl=1927.2 ctc=0.145 style=1.464 | val_coord=-8.7898 CTC_acc=75.9% (best=76.2%) | 8.0s
+P2 135/200 | loss=-7.7426 coord=-8.6643 pen=0.0142 kl=1927.4 ctc=0.145 style=1.472 | val_coord=-8.8027 CTC_acc=75.8% (best=76.2%) | 8.0s
+P2 136/200 | loss=-7.7457 coord=-8.6650 pen=0.0142 kl=1927.7 ctc=0.145 style=1.468 | val_coord=-8.8043 CTC_acc=75.6% (best=76.2%) | 8.1s
+P2 137/200 | loss=-7.7558 coord=-8.6682 pen=0.0142 kl=1930.1 ctc=0.143 style=1.477 | val_coord=-8.8074 CTC_acc=75.5% (best=76.2%) | 8.0s
+P2 138/200 | loss=-7.7619 coord=-8.6747 pen=0.0142 kl=1929.2 ctc=0.143 style=1.478 | val_coord=-8.7963 CTC_acc=75.8% (best=76.2%) | 8.0s
+P2 139/200 | loss=-7.7548 coord=-8.6709 pen=0.0142 kl=1929.9 ctc=0.144 style=1.469 | val_coord=-8.7908 CTC_acc=76.1% (best=76.2%) | 8.0s
+P2 140/200 | loss=-7.7669 coord=-8.6772 pen=0.0140 kl=1930.2 ctc=0.143 style=1.468 | val_coord=-8.7931 CTC_acc=76.0% (best=76.2%) | 8.0s
+P2 141/200 | loss=-7.7574 coord=-8.6742 pen=0.0141 kl=1931.3 ctc=0.144 style=1.473 | val_coord=-8.8135 CTC_acc=75.9% (best=76.2%) | 7.8s
+P2 142/200 | loss=-7.7797 coord=-8.6888 pen=0.0139 kl=1929.8 ctc=0.143 style=1.460 | val_coord=-8.8119 CTC_acc=76.0% (best=76.2%) | 8.0s
+P2 143/200 | loss=-7.7724 coord=-8.6817 pen=0.0142 kl=1932.0 ctc=0.143 style=1.470 | val_coord=-8.8231 CTC_acc=76.1% (best=76.2%) | 8.1s
+P2 144/200 | loss=-7.7694 coord=-8.6859 pen=0.0143 kl=1931.7 ctc=0.144 style=1.472 | val_coord=-8.8155 CTC_acc=75.8% (best=76.2%) | 8.0s
+
+Early stopping at epoch 194 (patience=50)
+
+Done in 684s (11.4 min)
+Best CTC accuracy: 76.2%
+Best coord NLL: -8.8231
+
+Sample CTC decodes:
+  Target: "has a devoted following ."
+  Pred:   "has a devoted following."
+
+  Target: "suppose that the original"
+  Pred:   "suppose that the original"
+
+  Target: "resolution on the subject"
+  Pred:   "resolution on the subjeat"
+
+  Target: "by one author befor the"
+  Pred:   "by one author befor the"
+
+  Target: "supply dangerous drugs and to"
+  Pred:   "suppley dangerous drugs and to"
+
+  Target: "my hand; That my hand"
+  Pred:   "my hand; That my hand"
+
+  Target: "To Germany's Western allies the"
+  Pred:   "To yermany's Western allies the"
+
+  Target: "craft in this country and particularly"
+  Pred:   "craft in this country and particularly"
+

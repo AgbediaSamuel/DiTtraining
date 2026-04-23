@@ -1,0 +1,95 @@
+=== Step 1: InkVAE v2 retrain with augmentation (200 epochs) ===
+Wed Apr 15 06:40:01 UTC 2026
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 1,027,668 params (d_z=256, ds=4, M=20)
+Epoch   1 | loss=0.5885 coord=-0.1884 pen=0.1183 kl=352.23 style=5.3680 | 2s
+Epoch   5 | loss=-1.6822 coord=-2.2309 pen=0.0276 kl=735.07 style=4.8613 | 7s
+Epoch  10 | loss=-2.4050 coord=-2.8893 pen=0.0260 kl=936.44 style=4.2306 | 15s
+Epoch  15 | loss=-2.8420 coord=-3.2949 pen=0.0252 kl=1059.32 style=3.9188 | 22s
+Epoch  20 | loss=-3.6437 coord=-4.0540 pen=0.0213 kl=1113.16 style=3.5652 | 29s
+Epoch  25 | loss=-3.3952 coord=-3.7982 pen=0.0201 kl=1195.91 style=3.5094 | 36s
+Epoch  30 | loss=-4.4799 coord=-4.8459 pen=0.0180 kl=1263.85 style=3.1721 | 43s
+Epoch  35 | loss=-4.5256 coord=-4.8707 pen=0.0172 kl=1249.57 style=2.9813 | 50s
+Epoch  40 | loss=-5.0672 coord=-5.4007 pen=0.0165 kl=1273.16 style=2.8773 | 57s
+Epoch  45 | loss=-4.4001 coord=-4.7190 pen=0.0162 kl=1378.41 style=2.7258 | 64s
+Epoch  50 | loss=-4.9002 coord=-5.2074 pen=0.0160 kl=1391.60 style=2.6132 | 71s
+Epoch  55 | loss=-4.6467 coord=-4.9393 pen=0.0157 kl=1425.58 style=2.4686 | 79s
+Epoch  60 | loss=-5.7032 coord=-5.9768 pen=0.0153 kl=1459.33 style=2.2837 | 86s
+Epoch  65 | loss=-5.4936 coord=-5.7539 pen=0.0148 kl=1455.89 style=2.1622 | 93s
+Epoch  70 | loss=-5.8664 coord=-6.1212 pen=0.0146 kl=1507.69 style=2.1040 | 100s
+Epoch  75 | loss=-5.0709 coord=-5.3284 pen=0.0146 kl=1542.93 style=2.1285 | 107s
+Epoch  80 | loss=-6.5432 coord=-6.7866 pen=0.0142 kl=1541.24 style=1.9966 | 114s
+Epoch  85 | loss=-6.0182 coord=-6.2579 pen=0.0140 kl=1573.03 style=1.9601 | 121s
+Epoch  90 | loss=-6.2593 coord=-6.4923 pen=0.0137 kl=1570.37 style=1.8990 | 128s
+Epoch  95 | loss=-6.9016 coord=-7.1295 pen=0.0137 kl=1588.08 style=1.8470 | 135s
+Epoch 100 | loss=-6.0509 coord=-6.2800 pen=0.0136 kl=1602.61 style=1.8593 | 142s
+Epoch 105 | loss=-5.9175 coord=-6.1392 pen=0.0133 kl=1609.27 style=1.7894 | 149s
+Epoch 110 | loss=-6.9479 coord=-7.1639 pen=0.0131 kl=1622.63 style=1.7364 | 156s
+Epoch 115 | loss=-7.2643 coord=-7.4751 pen=0.0129 kl=1631.22 style=1.6865 | 163s
+Epoch 120 | loss=-7.3580 coord=-7.5685 pen=0.0127 kl=1647.42 style=1.6866 | 171s
+Epoch 125 | loss=-7.3884 coord=-7.5992 pen=0.0127 kl=1666.14 style=1.6884 | 178s
+Epoch 130 | loss=-7.5086 coord=-7.7156 pen=0.0126 kl=1680.37 style=1.6491 | 185s
+Epoch 135 | loss=-7.5711 coord=-7.7785 pen=0.0126 kl=1698.51 style=1.6510 | 192s
+Epoch 140 | loss=-7.2139 coord=-7.4224 pen=0.0125 kl=1701.46 style=1.6644 | 199s
+Epoch 145 | loss=-7.7817 coord=-7.9846 pen=0.0124 kl=1723.81 style=1.6082 | 206s
+Epoch 150 | loss=-7.8520 coord=-8.0547 pen=0.0124 kl=1745.74 style=1.6046 | 213s
+Epoch 155 | loss=-7.9257 coord=-8.1282 pen=0.0123 kl=1767.24 style=1.6015 | 221s
+Epoch 160 | loss=-7.9932 coord=-8.1958 pen=0.0124 kl=1787.16 style=1.5997 | 228s
+Epoch 165 | loss=-8.0633 coord=-8.2661 pen=0.0123 kl=1805.83 style=1.6015 | 235s
+Epoch 170 | loss=-8.1250 coord=-8.3292 pen=0.0123 kl=1825.11 style=1.6148 | 242s
+Epoch 175 | loss=-8.1910 coord=-8.3958 pen=0.0124 kl=1840.06 style=1.6167 | 249s
+Epoch 180 | loss=-8.1506 coord=-8.3550 pen=0.0123 kl=1855.53 style=1.6128 | 256s
+Epoch 185 | loss=-8.2896 coord=-8.4955 pen=0.0123 kl=1869.58 style=1.6271 | 264s
+Epoch 190 | loss=-8.3066 coord=-8.5115 pen=0.0123 kl=1879.31 style=1.6150 | 271s
+Epoch 195 | loss=-8.3294 coord=-8.5335 pen=0.0124 kl=1884.69 style=1.6052 | 278s
+Epoch 200 | loss=-8.3327 coord=-8.5375 pen=0.0123 kl=1885.69 style=1.6139 | 285s
+Done! Best loss: -8.3327, total: 285s
+Params: 1,027,668
+Step 1 done
+
+=== Step 2: Stroke DiT v2 d=256 L=4 (500 epochs) ===
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE v2
+Pre-encoding samples through InkVAE v2...
+  Encoded 12195 samples, d_z=256, max_tokens=500
+Stroke DiT v2: 11,744,000 params
+  Epoch   1 | loss 175.882010 | best 175.882010 | 15s
+  Epoch  10 | loss 97.672760 | best 97.672760 | 148s
+  Epoch  20 | loss 98.196492 | best 97.377839 | 295s
+  Epoch  30 | loss 96.772068 | best 95.301546 | 443s
+  Epoch  40 | loss 96.629012 | best 94.429910 | 590s
+  Epoch  50 | loss 94.222917 | best 92.699013 | 738s
+  Epoch  60 | loss 92.791269 | best 92.699013 | 885s
+  Epoch  70 | loss 94.071881 | best 91.821127 | 1033s
+  Epoch  80 | loss 92.612598 | best 91.821127 | 1180s
+  Epoch  90 | loss 93.260520 | best 90.992975 | 1327s
+  Epoch 100 | loss 90.287527 | best 89.485837 | 1475s
+  Epoch 110 | loss 91.608861 | best 89.409342 | 1623s
+  Epoch 120 | loss 89.573011 | best 88.518328 | 1771s
+  Epoch 130 | loss 88.494338 | best 88.494338 | 1919s
+  Epoch 140 | loss 88.361849 | best 87.414144 | 2067s
+  Epoch 150 | loss 86.928248 | best 86.928248 | 2215s
+  Epoch 160 | loss 86.058734 | best 86.058734 | 2363s
+  Epoch 170 | loss 87.481928 | best 85.781309 | 2511s
+  Epoch 180 | loss 85.821560 | best 85.781309 | 2661s
+  Epoch 190 | loss 85.773990 | best 85.754632 | 2809s
+  Epoch 200 | loss 85.927761 | best 85.520848 | 2956s
+  Epoch 210 | loss 86.875478 | best 84.873479 | 3105s

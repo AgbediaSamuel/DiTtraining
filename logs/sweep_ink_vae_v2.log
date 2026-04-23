@@ -1,0 +1,97 @@
+InkVAE v2 Fast Sweep (no augmentation, 12K samples)
+Wed Apr 15 02:57:16 UTC 2026
+
+Config: small_ds4
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 666,580 params (d_z=128, ds=4, M=20)
+Epoch   1 | loss=-0.0273 coord=-0.7424 pen=0.0887 kl=205.35 style=5.3566 | 8s
+Epoch   5 | loss=-2.7129 coord=-3.2563 pen=0.0255 kl=500.33 style=4.8737 | 36s
+Epoch  10 | loss=-3.9392 coord=-4.4241 pen=0.0219 kl=614.33 style=4.3491 | 71s
+Epoch  15 | loss=-4.6881 coord=-5.1378 pen=0.0197 kl=682.17 style=4.0351 | 105s
+Epoch  20 | loss=-5.6674 coord=-6.1084 pen=0.0188 kl=731.15 style=3.9611 | 140s
+Epoch  25 | loss=-6.4065 coord=-6.8476 pen=0.0190 kl=759.03 style=3.9555 | 174s
+Epoch  30 | loss=-6.7705 coord=-7.2111 pen=0.0192 kl=780.44 style=3.9442 | 209s
+Done! Best loss: -6.7705, total: 209s
+Params: 666,580
+
+Config: small_ds8
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 732,500 params (d_z=128, ds=8, M=20)
+Epoch   1 | loss=0.3804 coord=-0.4345 pen=0.1393 kl=155.14 style=5.3477 | 7s
+Epoch   5 | loss=-1.9824 coord=-2.4635 pen=0.0164 kl=460.97 style=4.4365 | 34s
+Epoch  10 | loss=-3.3043 coord=-3.7516 pen=0.0178 kl=574.20 style=4.0590 | 67s
+Epoch  15 | loss=-3.9756 coord=-4.4147 pen=0.0187 kl=640.67 style=3.9530 | 100s
+Epoch  20 | loss=-5.0664 coord=-5.5000 pen=0.0183 kl=698.41 style=3.8988 | 133s
+Epoch  25 | loss=-5.7624 coord=-6.1972 pen=0.0184 kl=750.58 style=3.9051 | 165s
+Epoch  30 | loss=-6.0440 coord=-6.4811 pen=0.0184 kl=787.97 style=3.9234 | 198s
+Done! Best loss: -6.0440, total: 198s
+Params: 732,500
+
+Config: med_ds4
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 1,027,668 params (d_z=256, ds=4, M=20)
+Epoch   1 | loss=0.0341 coord=-0.6528 pen=0.0734 kl=380.69 style=5.3640 | 9s
+Epoch   5 | loss=-2.5121 coord=-3.0228 pen=0.0271 kl=890.10 style=4.4762 | 40s
+Epoch  10 | loss=-4.2569 coord=-4.7064 pen=0.0241 kl=1131.15 style=3.8995 | 78s
+Epoch  15 | loss=-4.7655 coord=-5.1915 pen=0.0213 kl=1240.43 style=3.7099 | 117s
+Epoch  20 | loss=-5.4771 coord=-5.8865 pen=0.0203 kl=1340.17 style=3.5541 | 156s
+Epoch  25 | loss=-6.3524 coord=-6.7566 pen=0.0199 kl=1400.01 style=3.5041 | 195s
+Epoch  30 | loss=-6.8339 coord=-7.2371 pen=0.0196 kl=1435.29 style=3.4950 | 234s
+Done! Best loss: -6.8339, total: 234s
+Params: 1,027,668
+
+Config: med_ds8
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 1,093,588 params (d_z=256, ds=8, M=20)
+Epoch   1 | loss=0.3018 coord=-0.4876 pen=0.1280 kl=291.61 style=5.3048 | 8s
+Epoch   5 | loss=-2.2701 coord=-2.7265 pen=0.0167 kl=790.13 style=4.1519 | 35s
+Epoch  10 | loss=-3.6784 coord=-4.0935 pen=0.0157 kl=996.65 style=3.7372 | 70s
+Epoch  15 | loss=-4.7869 coord=-5.1799 pen=0.0143 kl=1128.80 style=3.5313 | 104s
+Epoch  20 | loss=-5.4226 coord=-5.8078 pen=0.0137 kl=1209.62 style=3.4573 | 139s
+Epoch  25 | loss=-5.9579 coord=-6.3423 pen=0.0134 kl=1305.86 style=3.4449 | 174s
+Epoch  30 | loss=-6.3329 coord=-6.7179 pen=0.0133 kl=1362.75 style=3.4483 | 208s
+Done! Best loss: -6.3329, total: 208s
+Params: 1,093,588
+
+SWEEP DONE
+Wed Apr 15 03:17:56 UTC 2026

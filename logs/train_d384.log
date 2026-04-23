@@ -1,0 +1,30 @@
+Loading IAM-OnDB...
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+9677 train samples
+Loaded InkVAE v2
+  Computing latent normalization stats...
+  Latent stats computed: d_z=256, max_tokens=500
+Stroke DiT d=384: 36,698,368 params
+  Epoch    1 | loss 170.5928 | best 170.5928 | patience 0/100 | 15s
+  Epoch   25 | loss 95.3530 | best 92.7193 | patience 7/100 | 372s
+  Epoch   50 | loss 92.1569 | best 92.1569 | patience 0/100 | 742s
+  Epoch   75 | loss 92.7350 | best 90.7737 | patience 8/100 | 1113s
+  Epoch  100 | loss 91.3641 | best 90.7735 | patience 10/100 | 1483s
+  Epoch  125 | loss 91.9523 | best 89.0412 | patience 22/100 | 1854s
+  Epoch  150 | loss 89.4159 | best 86.5795 | patience 8/100 | 2224s
+  Epoch  175 | loss 87.3149 | best 86.5795 | patience 33/100 | 2595s
+  Epoch  200 | loss 88.1288 | best 86.1540 | patience 6/100 | 2965s
+  Epoch  225 | loss 86.6560 | best 85.3955 | patience 22/100 | 3336s
+  Epoch  250 | loss 85.4170 | best 84.3918 | patience 19/100 | 3707s
+  Epoch  275 | loss 87.4233 | best 84.3918 | patience 44/100 | 4077s
+  Epoch  300 | loss 85.9446 | best 84.3918 | patience 69/100 | 4450s
+  Epoch  325 | loss 88.0954 | best 84.3918 | patience 94/100 | 4823s
+  Early stopping at epoch 331. Best: 84.3918
+Stroke DiT d=384 done. Best: 84.3918 (4913s)

@@ -1,0 +1,39 @@
+=== InkVAE v2 Full Training (med_ds4, augmented) ===
+Wed Apr 15 03:21:10 UTC 2026
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 1,027,668 params (d_z=256, ds=4, M=20)
+Epoch   1 | loss=0.1047 coord=-0.6562 pen=0.1099 kl=447.83 style=5.3660 | 9s
+Epoch   5 | loss=-2.7301 coord=-3.2369 pen=0.0226 kl=939.17 style=4.5233 | 40s
+Epoch  10 | loss=-3.6326 coord=-4.0691 pen=0.0178 kl=1102.82 style=3.8991 | 78s
+Epoch  15 | loss=-4.1087 coord=-4.5033 pen=0.0153 kl=1228.27 style=3.5160 | 117s
+Epoch  20 | loss=-4.4663 coord=-4.8255 pen=0.0137 kl=1261.42 style=3.1921 | 155s
+Epoch  25 | loss=-5.1330 coord=-5.4532 pen=0.0121 kl=1335.64 style=2.8277 | 194s
+Epoch  30 | loss=-4.9112 coord=-5.2113 pen=0.0112 kl=1380.68 style=2.6386 | 232s
+Epoch  35 | loss=-5.9010 coord=-6.1694 pen=0.0100 kl=1449.20 style=2.3405 | 271s
+Epoch  40 | loss=-5.6562 coord=-5.9169 pen=0.0093 kl=1493.31 style=2.2716 | 310s
+Epoch  45 | loss=-5.8270 coord=-6.0760 pen=0.0083 kl=1532.12 style=2.1718 | 348s
+Epoch  50 | loss=-6.6632 coord=-6.9008 pen=0.0075 kl=1562.47 style=2.0702 | 387s
+Epoch  55 | loss=-7.1030 coord=-7.3308 pen=0.0069 kl=1594.54 style=1.9804 | 426s
+Epoch  60 | loss=-7.1324 coord=-7.3533 pen=0.0062 kl=1608.32 style=1.9241 | 465s
+Epoch  65 | loss=-7.4600 coord=-7.6760 pen=0.0059 kl=1643.28 style=1.8766 | 503s
+Epoch  70 | loss=-7.5917 coord=-7.8068 pen=0.0057 kl=1682.30 style=1.8681 | 541s
+Epoch  75 | loss=-7.7892 coord=-8.0020 pen=0.0055 kl=1707.23 style=1.8484 | 579s
+Epoch  80 | loss=-7.9286 coord=-8.1417 pen=0.0055 kl=1748.50 style=1.8459 | 618s
+Epoch  85 | loss=-8.0997 coord=-8.3110 pen=0.0053 kl=1768.42 style=1.8317 | 657s
+Epoch  90 | loss=-8.0507 coord=-8.2634 pen=0.0054 kl=1801.68 style=1.8400 | 695s
+Epoch  95 | loss=-8.2710 coord=-8.4823 pen=0.0052 kl=1826.60 style=1.8253 | 734s
+Epoch 100 | loss=-8.3141 coord=-8.5259 pen=0.0053 kl=1831.95 style=1.8292 | 773s
+Done! Best loss: -8.3141, total: 773s
+Params: 1,027,668
+
+=== Stroke DiT v2 Training ===

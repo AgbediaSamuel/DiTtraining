@@ -1,0 +1,7 @@
+Found 1545923 PNGs
+HSF sample (first 1000): {2: 1000}
+Processing with 32 workers...
+Train: (1463336, 128, 128), Test: (82587, 128, 128)
+Train: 62 classes, per-class min=3840 max=76098 mean=23602
+Test: 62 classes, per-class min=293 max=6655 mean=1332
+Total time: 182s

@@ -1,0 +1,88 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Config: resume=best_image_dit_sd19_trained.pt, EMA decay=0.999, lr=0.0003
+Loaded 1463336 images
+Train: 1390169, Val: 73167
+Loaded weights from best_image_dit_sd19_trained.pt
+Model: 46,890,688 params
+EMA initialized from model weights (decay=0.999)
+Epoch   1/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 3.00e-04 | 433s
+Epoch   2/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 3.00e-04 | 865s
+Epoch   3/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 1/20 | lr 2.99e-04 | 1296s
+Epoch   4/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 2/20 | lr 2.99e-04 | 1728s
+Epoch   5/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 2.98e-04 | 2160s
+Epoch   6/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 1/20 | lr 2.97e-04 | 2591s
+Epoch   7/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 2.96e-04 | 3023s
+Epoch   8/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 1/20 | lr 2.95e-04 | 3455s
+Epoch   9/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 2/20 | lr 2.94e-04 | 3886s
+Epoch  10/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 3/20 | lr 2.93e-04 | 4318s
+Epoch  11/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 4/20 | lr 2.91e-04 | 4750s
+Epoch  12/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 5/20 | lr 2.89e-04 | 5181s
+Epoch  13/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 6/20 | lr 2.88e-04 | 5613s
+Epoch  14/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 2.86e-04 | 6045s
+Epoch  15/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 1/20 | lr 2.84e-04 | 6477s
+Epoch  16/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 2/20 | lr 2.81e-04 | 6909s
+Epoch  17/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 3/20 | lr 2.79e-04 | 7341s
+Epoch  18/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0017 | patience 0/20 | lr 2.77e-04 | 7773s
+Epoch  19/100 | train 0.0017 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 2.74e-04 | 8205s
+Epoch  20/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 2.71e-04 | 8636s
+Epoch  21/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 2.69e-04 | 9068s
+Epoch  22/100 | train 0.0017 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 3/20 | lr 2.66e-04 | 9500s
+Epoch  23/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0016 | patience 4/20 | lr 2.63e-04 | 9931s
+Epoch  24/100 | train 0.0017 | val_model 0.0017 | val_ema 0.0018 | best 0.0016 | patience 5/20 | lr 2.59e-04 | 10363s
+Epoch  25/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 2.56e-04 | 10795s
+Epoch  26/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 2.53e-04 | 11234s
+Epoch  27/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 2.49e-04 | 11665s
+Epoch  28/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 3/20 | lr 2.46e-04 | 12097s
+Epoch  29/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 2.42e-04 | 12529s
+Epoch  30/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 2.38e-04 | 12960s
+Epoch  31/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 2.34e-04 | 13392s
+Epoch  32/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 2.30e-04 | 13824s
+Epoch  33/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 2.26e-04 | 14255s
+Epoch  34/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 2.22e-04 | 14687s
+Epoch  35/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 3/20 | lr 2.18e-04 | 15118s
+Epoch  36/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 4/20 | lr 2.14e-04 | 15550s
+Epoch  37/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 2.10e-04 | 15982s
+Epoch  38/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 2.05e-04 | 16414s
+Epoch  39/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 2.01e-04 | 16845s
+Epoch  40/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 3/20 | lr 1.96e-04 | 17277s
+Epoch  41/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 4/20 | lr 1.92e-04 | 17709s
+Epoch  42/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 1.87e-04 | 18141s
+Epoch  43/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 1.83e-04 | 18572s
+Epoch  44/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 1.78e-04 | 19004s
+Epoch  45/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 3/20 | lr 1.73e-04 | 19435s
+Epoch  46/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 4/20 | lr 1.69e-04 | 19867s
+Epoch  47/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 5/20 | lr 1.64e-04 | 20299s
+Epoch  48/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 6/20 | lr 1.59e-04 | 20730s
+Epoch  49/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 7/20 | lr 1.55e-04 | 21162s
+Epoch  50/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 8/20 | lr 1.50e-04 | 21594s
+Epoch  51/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 9/20 | lr 1.45e-04 | 22033s
+Epoch  52/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 10/20 | lr 1.41e-04 | 22465s
+Epoch  53/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 1.36e-04 | 22896s
+Epoch  54/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 1.31e-04 | 23329s
+Epoch  55/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 1.27e-04 | 23761s
+Epoch  56/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 1/20 | lr 1.22e-04 | 24192s
+Epoch  57/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 2/20 | lr 1.17e-04 | 24624s
+Epoch  58/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0016 | patience 0/20 | lr 1.13e-04 | 25056s
+Epoch  59/100 | train 0.0016 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 0/20 | lr 1.08e-04 | 25488s
+Epoch  60/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0015 | patience 1/20 | lr 1.04e-04 | 25919s
+Epoch  61/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0015 | patience 2/20 | lr 9.92e-05 | 26351s
+Epoch  62/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0015 | patience 3/20 | lr 9.48e-05 | 26783s
+Epoch  63/100 | train 0.0016 | val_model 0.0016 | val_ema 0.0018 | best 0.0015 | patience 4/20 | lr 9.04e-05 | 27214s
+Epoch  64/100 | train 0.0016 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 0/20 | lr 8.61e-05 | 27646s
+Epoch  65/100 | train 0.0016 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 1/20 | lr 8.19e-05 | 28078s
+Epoch  66/100 | train 0.0016 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 2/20 | lr 7.77e-05 | 28509s
+Epoch  67/100 | train 0.0016 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 3/20 | lr 7.36e-05 | 28941s
+Epoch  68/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 4/20 | lr 6.96e-05 | 29373s
+Epoch  69/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 5/20 | lr 6.57e-05 | 29804s
+Epoch  70/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 0/20 | lr 6.18e-05 | 30236s
+Epoch  71/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 0/20 | lr 5.81e-05 | 30668s
+Epoch  72/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 1/20 | lr 5.44e-05 | 31100s
+Epoch  73/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 2/20 | lr 5.08e-05 | 31531s
+Epoch  74/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 3/20 | lr 4.73e-05 | 31963s
+Epoch  75/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 4/20 | lr 4.39e-05 | 32395s
+Epoch  76/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 5/20 | lr 4.07e-05 | 32834s
+Epoch  77/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 6/20 | lr 3.75e-05 | 33265s
+Epoch  78/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 7/20 | lr 3.44e-05 | 33697s
+Epoch  79/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 8/20 | lr 3.15e-05 | 34129s
+Epoch  80/100 | train 0.0015 | val_model 0.0015 | val_ema 0.0018 | best 0.0015 | patience 0/20 | lr 2.86e-05 | 34561s

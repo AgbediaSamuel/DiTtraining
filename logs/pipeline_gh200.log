@@ -1,0 +1,98 @@
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+Train: 9677, Val: 2518, Writers: 217
+InkVAE v2: 1,027,668 params (d_z=256, ds=4, M=20)
+Epoch   1 | loss=0.0353 coord=-0.6788 pen=0.0894 kl=404.51 style=5.3124 | 2s
+Epoch   5 | loss=-2.6031 coord=-3.1257 pen=0.0281 kl=917.26 style=4.5714 | 9s
+Epoch  10 | loss=-3.5080 coord=-3.9618 pen=0.0241 kl=1133.21 style=3.9418 | 18s
+Epoch  15 | loss=-4.4852 coord=-4.8930 pen=0.0199 kl=1236.07 style=3.5554 | 27s
+Epoch  20 | loss=-4.5066 coord=-4.8822 pen=0.0176 kl=1299.12 style=3.2733 | 35s
+Epoch  25 | loss=-5.0758 coord=-5.4254 pen=0.0168 kl=1390.61 style=3.0208 | 44s
+Epoch  30 | loss=-5.3450 coord=-5.6735 pen=0.0160 kl=1426.30 style=2.8212 | 53s
+Epoch  35 | loss=-5.7759 coord=-6.0812 pen=0.0154 kl=1467.58 style=2.5979 | 61s
+Epoch  40 | loss=-6.4228 coord=-6.7100 pen=0.0150 kl=1519.89 style=2.4194 | 70s
+Epoch  45 | loss=-5.8522 coord=-6.1315 pen=0.0149 kl=1572.37 style=2.3380 | 79s
+Epoch  50 | loss=-6.6660 coord=-6.9287 pen=0.0144 kl=1603.71 style=2.1784 | 87s
+Epoch  55 | loss=-6.9744 coord=-7.2278 pen=0.0141 kl=1629.50 style=2.0882 | 96s
+Epoch  60 | loss=-7.1037 coord=-7.3490 pen=0.0138 kl=1651.69 style=2.0115 | 104s
+Epoch  65 | loss=-7.3930 coord=-7.6316 pen=0.0136 kl=1684.74 style=1.9458 | 113s
+Epoch  70 | loss=-7.5290 coord=-7.7691 pen=0.0136 kl=1722.20 style=1.9567 | 122s
+Epoch  75 | loss=-7.7051 coord=-7.9399 pen=0.0133 kl=1733.57 style=1.9095 | 130s
+Epoch  80 | loss=-7.8583 coord=-8.0932 pen=0.0133 kl=1780.74 style=1.9060 | 139s
+Epoch  85 | loss=-8.0060 coord=-8.2419 pen=0.0131 kl=1811.08 style=1.9159 | 148s
+Epoch  90 | loss=-8.0629 coord=-8.2964 pen=0.0131 kl=1831.74 style=1.8901 | 156s
+Epoch  95 | loss=-8.1305 coord=-8.3650 pen=0.0131 kl=1852.44 style=1.8989 | 165s
+Epoch 100 | loss=-8.1831 coord=-8.4171 pen=0.0131 kl=1860.07 style=1.8917 | 174s
+Done! Best loss: -8.1831, total: 174s
+Params: 1,027,668
+InkVAE done
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE v2
+Pre-encoding samples through InkVAE v2...
+  Encoded 12195 samples, d_z=256, max_tokens=500
+Stroke DiT v2: 1,095,808 params
+  Epoch   1 | loss 211.113759 | best 211.113759 | 4s
+  Epoch  10 | loss 105.973196 | best 105.026661 | 44s
+  Epoch  20 | loss 101.357406 | best 100.007183 | 88s
+  Epoch  30 | loss 98.840005 | best 97.844757 | 132s
+  Epoch  40 | loss 99.157037 | best 97.844757 | 175s
+  Epoch  50 | loss 97.140399 | best 96.462913 | 219s
+  Epoch  60 | loss 95.261208 | best 95.261208 | 263s
+  Epoch  70 | loss 96.631617 | best 95.246444 | 307s
+  Epoch  80 | loss 94.714545 | best 94.714545 | 351s
+  Epoch  90 | loss 96.772795 | best 94.692406 | 395s
+  Epoch 100 | loss 94.642666 | best 94.427800 | 439s
+
+Generating samples...
+Saved stroke_dit_v2_samples.png
+Total time: 440s
+Stroke DiT done
+Using device: cuda
+Personal data: 540 samples, 36 classes
+Train: 459 (augmented on-the-fly), Val: 81
+Loaded pretrained weights
+Frozen: 7,110,144 params, Trainable: 8,995,600 / 16,105,744 (55.9%)
+Epoch   1 | Train: 0.0374 | Val: 0.0531 | Best: 0.0531 | 1s
+Epoch  10 | Train: 0.0208 | Val: 0.0343 | Best: 0.0343 | 3s
+Epoch  20 | Train: 0.0282 | Val: 0.0660 | Best: 0.0343 | 6s
+Epoch  30 | Train: 0.0214 | Val: 0.0516 | Best: 0.0343 | 8s
+Epoch  40 | Train: 0.0276 | Val: 0.0456 | Best: 0.0343 | 10s
+Epoch  50 | Train: 0.0247 | Val: 0.0495 | Best: 0.0343 | 13s
+Epoch  60 | Train: 0.0249 | Val: 0.0393 | Best: 0.0343 | 22s
+Epoch  70 | Train: 0.0235 | Val: 0.0700 | Best: 0.0343 | 24s
+Epoch  80 | Train: 0.0264 | Val: 0.0525 | Best: 0.0343 | 27s
+Epoch  90 | Train: 0.0267 | Val: 0.0634 | Best: 0.0343 | 29s
+Epoch 100 | Train: 0.0270 | Val: 0.0554 | Best: 0.0343 | 32s
+Epoch 110 | Train: 0.0199 | Val: 0.0566 | Best: 0.0343 | 40s
+Epoch 120 | Train: 0.0226 | Val: 0.0580 | Best: 0.0343 | 42s
+Epoch 130 | Train: 0.0262 | Val: 0.0986 | Best: 0.0343 | 45s
+Epoch 140 | Train: 0.0207 | Val: 0.0739 | Best: 0.0343 | 48s
+Epoch 150 | Train: 0.0202 | Val: 0.0683 | Best: 0.0343 | 51s
+Epoch 160 | Train: 0.0235 | Val: 0.0547 | Best: 0.0343 | 59s
+Epoch 170 | Train: 0.0224 | Val: 0.0894 | Best: 0.0343 | 62s
+Epoch 180 | Train: 0.0199 | Val: 0.0662 | Best: 0.0343 | 64s
+Epoch 190 | Train: 0.0251 | Val: 0.0877 | Best: 0.0343 | 67s
+Epoch 200 | Train: 0.0238 | Val: 0.0672 | Best: 0.0343 | 69s
+
+Best val: 0.0343
+Saved dit_personal_aug_cfg1.0.png
+Saved dit_personal_aug_cfg3.0.png
+Saved dit_personal_aug_cfg5.0.png
+Done! Total: 92s
+ALL DONE

@@ -1,0 +1,11 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Config: 128x128, patch=8, antialias=gaussian
+Loaded 1463336 images
+Train: 1390169, Val: 73167
+Model: 46,890,688 params, 256 tokens
+Epoch   1 | Train: 0.0197 | Val: 0.9999 | Best: 0.9999 | patience 0/20 | 423s
+Epoch  10 | Train: 0.0026 | Val: 0.9976 | Best: 0.9976 | patience 0/20 | 4235s
+Epoch  20 | Train: 0.0021 | Val: 0.9935 | Best: 0.9935 | patience 0/20 | 8476s
+Epoch  30 | Train: 0.0019 | Val: 0.9886 | Best: 0.9886 | patience 0/20 | 12724s
+RESCUED: saved model to /home/ubuntu/CS156/experiments/trained_model_rescue.pt

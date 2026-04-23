@@ -1,0 +1,31 @@
+=== Step 2: Train Stroke DiT (retry) ===
+Using device: cuda
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Loaded InkVAE (217 writers)
+Pre-encoding samples through InkVAE...
+  Encoded 12195 samples, latent dim: 128
+Stroke DiT: 11,579,264 params
+  Epoch   1 | loss 0.5813 | best 0.5813 | 2s
+  Epoch  10 | loss 0.2706 | best 0.2670 | 16s
+  Epoch  20 | loss 0.2607 | best 0.2607 | 31s
+  Epoch  30 | loss 0.2617 | best 0.2592 | 43s
+  Epoch  40 | loss 0.2558 | best 0.2544 | 51s
+  Epoch  50 | loss 0.2560 | best 0.2509 | 59s
+  Epoch  60 | loss 0.2504 | best 0.2449 | 66s
+  Epoch  70 | loss 0.2464 | best 0.2439 | 73s
+  Epoch  80 | loss 0.2513 | best 0.2426 | 86s
+  Epoch  90 | loss 0.2397 | best 0.2397 | 96s
+  Epoch 100 | loss 0.2419 | best 0.2379 | 110s
+
+Generating stroke samples...
+Traceback (most recent call last):
+  File "/lambda/nfs/CS156/experiments/stroke_dit.py", line 267, in <module>
+    coords = coords.cpu().numpy()
+RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.

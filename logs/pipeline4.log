@@ -1,0 +1,22 @@
+Using device: cuda
+Personal data: 540 samples, 36 classes
+Train: 459, Val: 81
+Loaded pretrained weights (72 keys)
+Epoch   1 | Train: 0.0451 | Val: 0.0719 | Best: 0.0719 | 2s
+Epoch  10 | Train: 0.0257 | Val: 0.0625 | Best: 0.0413 | 7s
+Epoch  20 | Train: 0.0228 | Val: 0.0709 | Best: 0.0377 | 13s
+Epoch  30 | Train: 0.0220 | Val: 0.0507 | Best: 0.0371 | 29s
+Epoch  40 | Train: 0.0280 | Val: 0.0625 | Best: 0.0371 | 35s
+Epoch  50 | Train: 0.0232 | Val: 0.0892 | Best: 0.0209 | 41s
+Epoch  60 | Train: 0.0207 | Val: 0.0531 | Best: 0.0209 | 54s
+Epoch  70 | Train: 0.0224 | Val: 0.0515 | Best: 0.0209 | 60s
+Epoch  80 | Train: 0.0220 | Val: 0.0911 | Best: 0.0209 | 74s
+Epoch  90 | Train: 0.0191 | Val: 0.1171 | Best: 0.0209 | 80s
+Epoch 100 | Train: 0.0188 | Val: 0.0675 | Best: 0.0209 | 85s
+
+Best val: 0.0209
+Saved dit_personal_cfg1.0.png
+Saved dit_personal_cfg3.0.png
+Saved dit_personal_cfg5.0.png
+Done! Total: 117s
+DONE

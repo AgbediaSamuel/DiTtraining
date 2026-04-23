@@ -1,0 +1,22 @@
+=== Step 3: EMNIST DiT samples ===
+Loaded EMNIST DiT (16,105,744 params)
+Saved emnist_dit_cfg1.0.png
+Saved emnist_dit_cfg3.0.png
+Saved emnist_dit_cfg5.0.png
+EMNIST samples done
+
+=== Step 4: Fine-tune on personal data ===
+Using device: cuda
+  A1/A2 data: 957 samples
+  Canvas data: 540 single-char samples
+Total personal data: 1497 samples
+Train: 1272, Val: 225
+Loaded pretrained weights (72 keys)
+Traceback (most recent call last):
+  File "/lambda/nfs/CS156/experiments/finetune_dit.py", line 129, in <module>
+    val_loss = validate_model(ema, diffusion, val_loader, device)
+  File "/usr/lib/python3/dist-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/lambda/nfs/CS156/experiments/dit_v2.py", line 291, in validate_model
+    model.eval()
+AttributeError: 'EMA' object has no attribute 'eval'

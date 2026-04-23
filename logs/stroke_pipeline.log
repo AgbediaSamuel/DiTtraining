@@ -1,0 +1,49 @@
+Device: NVIDIA GH200 480GB
+VRAM: 101.5 GB
+
+Loading IAM-OnDB...
+Parsing writer map...
+  Found 3468 form->writer mappings
+Parsing transcriptions...
+  Found transcriptions for 1907 forms
+Parsing stroke files...
+  Parsed 12195 samples, skipped 0
+  218 unique writers
+  Samples per writer: min=1, max=107, median=56
+Split: 9677 train, 2518 val (218 writers)
+
+=== STEP 2: Train InkVAE v2 ===
+InkVAE v2: 1,027,668 params
+  Epoch   1 | loss=0.6228 coord=-0.1391 pen=0.1115 kl=331 style=5.3566 | 2s
+  Epoch  20 | loss=-4.1166 coord=-4.4936 pen=0.0301 kl=1202 style=3.0482 | 27s
+  Epoch  40 | loss=-4.5470 coord=-4.8501 pen=0.0254 kl=1312 style=2.3911 | 53s
+  Epoch  60 | loss=-5.3935 coord=-5.6625 pen=0.0227 kl=1406 style=2.0964 | 79s
+  Epoch  80 | loss=-6.4406 coord=-6.6862 pen=0.0213 kl=1516 style=1.8784 | 105s
+  Epoch 100 | loss=-6.7226 coord=-6.9479 pen=0.0195 kl=1609 style=1.7021 | 131s
+  Epoch 120 | loss=-7.2460 coord=-7.4576 pen=0.0178 kl=1647 style=1.5962 | 157s
+  Epoch 140 | loss=-7.5019 coord=-7.7076 pen=0.0169 kl=1720 style=1.5480 | 183s
+  Epoch 160 | loss=-7.8313 coord=-8.0355 pen=0.0162 kl=1782 style=1.5398 | 209s
+  Epoch 180 | loss=-8.1551 coord=-8.3598 pen=0.0159 kl=1854 style=1.5425 | 235s
+  Epoch 200 | loss=-8.2519 coord=-8.4561 pen=0.0158 kl=1881 style=1.5383 | 261s
+InkVAE v2 done. Best: -8.2519 (261s)
+
+=== STEP 3A: Train Stroke DiT v2 d=256 L=4 ===
+  Computing latent normalization stats...
+  Latent stats computed: d_z=256, max_tokens=500
+Stroke DiT d=256: 11,744,000 params
+  Epoch    1 | loss 182.6100 | best 182.6100 | 7s
+  Epoch   50 | loss 93.5051 | best 91.4422 | 346s
+  Epoch  100 | loss 91.2340 | best 89.4781 | 691s
+  Epoch  150 | loss 86.0611 | best 86.0611 | 1036s
+  Epoch  200 | loss 90.2165 | best 86.0611 | 1384s
+  Epoch  250 | loss 91.5711 | best 86.0611 | 1731s
+  Epoch  300 | loss 109.0309 | best 86.0611 | 2077s
+  Epoch  350 | loss 118.2904 | best 86.0611 | 2424s
+  Epoch  400 | loss 94.8038 | best 86.0611 | 2770s
+  Epoch  450 | loss 94.0243 | best 86.0611 | 3117s
+  Epoch  500 | loss 92.9976 | best 86.0611 | 3463s
+Stroke DiT d=256 done. Best: 86.0611
+
+=== STEP 3B: Train Stroke DiT v2 d=384 L=6 ===
+Stroke DiT d=384: 36,698,368 params
+  Epoch    1 | loss 171.3441 | best 171.3441 | 15s
