@@ -1,6 +1,6 @@
 # DiTtraining
 
-Companion artifact for a dual-architecture handwriting-generation paper:
+Companion artifact and [full paper (`report.pdf`)](report.pdf) for a dual-architecture handwriting-generation study:
 an Image DiT (pixel-space, NIST SD19) and a Stroke DiT (latent-space, IAM-OnDB)
 with CTC-aware InkVAE for text conditioning.
 
@@ -8,6 +8,8 @@ with CTC-aware InkVAE for text conditioning.
 
 ```
 DiTtraining/
+├── report.pdf           Full 42-page paper ("Handwriting Generation with
+│                        Diffusion Transformers").
 ├── code/
 │   ├── architectures/   Model files: Image DiT, InkVAE (v1, v2),
 │   │                    Stroke DiT (v1–v4), U-ViT variant.
